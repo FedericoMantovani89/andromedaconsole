@@ -8,6 +8,9 @@ change that introduces the behaviour.
 
 ## [Unreleased]
 
+- Updated Electron to 45.8.2 (bundled Node.js 24.24.0, December 2026 security release).
+- Updated ws to 8.23.4 and DOMPurify to 3.5.2 to fix known vulnerabilities.
+
 ## [0.0.19] - 2026-11-13
 
 - Added an anti-slop audit of every delivered ticket (read-only, advisory, never fixes anything): the console measures lines changed, files touched, file length, runs of comment lines and the share of comments (zero tokens), runs the lint and format commands of the style profile on the changed files, and writes `audit-<sha>.json/.md` next to the ticket report with a verdict (ready, needs changes, split first).
